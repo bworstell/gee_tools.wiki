@@ -1,4 +1,4 @@
-Getting the tools to work (mainly ui.Map) requires some additional JupyterLab setup. The   
+Getting the tools to work (mainly ui.Map) requires some additional JupyterLab setup steps to enable viewing in Jupyter Notebooks.   
 
 ```python
 jupyter labextension install jupyter-leaflet
